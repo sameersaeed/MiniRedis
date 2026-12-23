@@ -54,7 +54,7 @@ Sample output:
 
 MiniRedis uses the Redis Serialization Protocol (RESP) for client communication.
 
-For example, a `SET test 321` request is encoded as:
+For example, a request like `SET test 321` would be encoded as:
 
 ```bash
 *3\r\n
@@ -81,7 +81,7 @@ The test suite covers:
 * Command execution and response generation
 * End-to-end TCP client/server communication
 
-You can run the tests with:
+You can run the tests, starting from the project root, with:
 
 ```bash
 cmake --build build -j$(nproc) --target miniredis_tests
